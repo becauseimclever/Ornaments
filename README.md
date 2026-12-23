@@ -1,2 +1,3 @@
 # Ornaments
-Scripts, DXF files, and resources for making holiday-agnostic ornaments, with Christmas projects first.
+
+A collection of scripts, DXF files, and other resources for designing and making ornaments. The project is holiday-agnostic, with Christmas projects first.
